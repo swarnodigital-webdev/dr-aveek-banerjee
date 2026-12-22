@@ -1,0 +1,3 @@
+DR. AVEEK BANERJEE — REVIEW BUILD
+
+20 pages, original supplied portrait and Facebook cover, and chamber details. Confirm medical copy, professional credentials, clinic schedules, photos, contact details and privacy notice with the doctor before launch. Appointment links open WhatsApp or the phone dialler; there is no booking backend. Review pages use noindex and robots disallow; these are not privacy controls. Before production, confirm final domain, enable indexing, add canonical URLs and sitemap, and configure analytics if appropriate. No traffic guarantees. See README.md for GitHub Pages instructions.
