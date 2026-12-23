@@ -23,3 +23,34 @@
   }
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',initSpecialties);else initSpecialties();
 })();
+
+/* Click-to-play hospital videos and a locally filtered chamber directory. */
+(function(){
+  function initPatientSections(){
+    document.querySelectorAll('[data-patient-video]').forEach(link=>{
+      link.addEventListener('click',event=>{
+        if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+        const id=link.dataset.patientVideo;
+        if(!/^[A-Za-z0-9_-]{11}$/.test(id))return;
+        event.preventDefault();
+        const frame=document.createElement('iframe');
+        frame.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';
+        frame.title=link.getAttribute('aria-label')||'Patient testimonial video';
+        frame.allow='accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen';
+        frame.referrerPolicy='strict-origin-when-cross-origin';
+        frame.allowFullscreen=true;
+        link.replaceWith(frame);frame.focus();
+      });
+    });
+    const finder=document.querySelector('.visit-finder');if(!finder)return;
+    const filters=Array.from(finder.querySelectorAll('[data-visit-filter]'));
+    const cards=Array.from(finder.querySelectorAll('[data-visit-area]'));
+    function filter(key){
+      filters.forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.visitFilter===key)));
+      cards.forEach(card=>card.hidden=key!=='all'&&card.dataset.visitArea!==key);
+    }
+    filters.forEach(button=>button.addEventListener('click',()=>filter(button.dataset.visitFilter)));
+    filter('Kalyani');
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',initPatientSections);else initPatientSections();
+})();
