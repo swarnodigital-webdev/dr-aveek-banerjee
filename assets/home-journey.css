@@ -165,3 +165,24 @@
 @media(max-width:900px){.tail-heading,.questions-grid{grid-template-columns:1fr;gap:16px}.tail-heading>p{justify-self:start;max-width:580px}.questions-intro>p{max-width:600px}.contact-panel{grid-template-columns:minmax(160px,.75fr) minmax(0,1.25fr)}.contact-portrait{min-height:300px}}
 @media(max-width:650px){.voice-grid,.visit-grid,.contact-panel{grid-template-columns:1fr}.tail-heading{margin-bottom:24px}.voice-grid{gap:17px}.voice-copy,.visit-card{padding:19px}.visit-toolbar{margin-bottom:16px;gap:13px}.visit-filters{gap:6px}.visit-filters button{font-size:11px;padding:9px 10px;gap:5px}.visit-filters button>svg{width:13px;height:13px}.visit-card h3{font-size:26px}.visit-address{min-height:0}.contact-portrait{min-height:0;aspect-ratio:4/3;max-height:310px}.contact-portrait img{object-position:50% 25%}.contact-content{padding:26px 21px 30px}.contact-content>p{font-size:14px}.contact-options{align-items:stretch;flex-direction:column}.contact-main,.contact-alt{justify-content:space-between}.questions-intro h2,.tail-heading h2{font-size:39px}.voice-note{font-size:11px}.question summary{font-size:14px;padding:15px}.question-answer{padding:0 15px 15px}}
 @media(prefers-reduced-motion:reduce){.voice-play-icon{transition:none}}
+
+/* Three original hospital video stories, source links and compact responsive layout. */
+.journey-home .patient-voices .voice-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.journey-home .patient-voices .voice-copy{padding:21px 19px 19px}
+.journey-home .patient-voices .voice-copy h3{font-size:clamp(22px,1.9vw,28px);line-height:1.19}
+.journey-home .patient-voices .voice-category{font-size:10px;line-height:1.5}
+.journey-home .patient-voices .voice-source{display:flex;flex-direction:column;align-items:flex-start;gap:5px}
+.journey-home .patient-voices .voice-stage{aspect-ratio:16/10}
+.voice-stage.story-third{background:linear-gradient(135deg,#285d5c,#467d73)}
+.journey-home .patient-voices .voice-video-top,.journey-home .patient-voices .voice-video-bottom{left:15px;right:15px}
+.journey-home .patient-voices .voice-play-icon{width:55px;height:55px}
+.patient-source-strip{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;background:white;border:1px solid #d0e4df;border-radius:13px;padding:20px;margin-top:22px}
+.patient-source-intro{display:flex;align-items:center;gap:13px;flex:1;min-width:210px}
+.patient-source-icon{width:46px;height:46px;display:grid;place-items:center;background:#e2f2ed;color:#086d77;border-radius:12px;flex:0 0 46px}
+.patient-source-intro strong{display:block;font-size:16px;font-weight:650;line-height:1.35}
+.patient-source-intro div>span{display:block;font-size:12px;color:#50686d;margin-top:4px}
+.patient-source-links{display:flex;flex-wrap:wrap;gap:9px}
+.patient-source-links a{display:inline-flex;align-items:center;gap:13px;border:1px solid #bed8d4;border-radius:999px;padding:10px 15px;font-size:12px;font-weight:650;color:#086d77;line-height:1.4}
+.patient-source-links a:hover{background:#e2f2ed}
+@media(max-width:900px){.journey-home .patient-voices .voice-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.journey-home .patient-voices .voice-grid{grid-template-columns:1fr}.patient-source-strip{padding:15px;gap:14px}.patient-source-intro{min-width:0}.patient-source-links{width:100%}.patient-source-links a{flex:1;justify-content:space-between}.journey-home .patient-voices .voice-copy{padding:19px}}
