@@ -41,3 +41,77 @@ h1,h2,h3,p{margin:0}h1,h2{font-family:var(--serif);font-weight:400;letter-spacin
 
 /* Keep the client's original quote as the banner heading, without an oversized text block. */
 .hero h1.quote-heading{font-size:clamp(39px,4.1vw,58px);line-height:1.12;max-width:535px}.hero h1.quote-heading em{display:block;font-size:.83em;line-height:1.17;letter-spacing:-.032em;margin-top:8px}.hero-attribution{color:#d9eaf5;font-size:12px;margin:14px 0 0}.hero-intro{margin-bottom:23px}@media(max-width:850px){.hero h1.quote-heading{font-size:clamp(36px,5.5vw,49px)}}@media(max-width:580px){.hero h1.quote-heading{font-size:clamp(33px,8.2vw,42px)}.hero h1.quote-heading em{font-size:.83em}.hero-attribution{font-size:11px}.hero-intro{margin:13px 0 19px}}
+
+/* Home 2: distinct care directory and weekly appointment planner.
+   Replaces the hospital-inspired bento block and shortcut tile row. */
+.care-directory-section{background:linear-gradient(180deg,#f4f8fa 0%,#fff 70%);border-block:1px solid #e5edf1}
+.care-directory-heading{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);align-items:end;gap:clamp(24px,5vw,75px);margin-bottom:30px}
+.care-directory-heading h2{font-size:clamp(36px,4.15vw,56px);line-height:1.1}
+.care-directory-heading>div:last-child{max-width:440px;justify-self:end}
+.care-directory-heading p{font-size:15px;line-height:1.7;margin-bottom:12px}
+.care-filter-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:0 0 16px;padding:0 0 14px;border-bottom:1px solid #dce6ec}
+.care-filter-buttons{display:flex;align-items:center;flex-wrap:wrap;gap:7px}
+.care-filter-buttons button{display:inline-flex;align-items:center;gap:8px;font-weight:650;font-size:13px;line-height:1.35;padding:10px 14px;background:transparent;color:#33586f;border:1px solid #d2e1e9;border-radius:999px;min-height:42px}
+.care-filter-buttons button small{font-size:10px;min-width:18px;min-height:18px;display:grid;place-items:center;border-radius:50%;background:#e5eef3;color:#16486d}
+.care-filter-buttons button:hover{background:#e8f1f6}
+.care-filter-buttons button[aria-pressed=true]{background:#0b4679;color:white;border-color:#0b4679}
+.care-filter-buttons button[aria-pressed=true] small{background:white;color:#0b4679}
+.care-count{font-size:12px;color:#59707d}
+.care-directory-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.care-directory-card{position:relative;display:grid;grid-template-columns:88px minmax(0,1fr) 30px;gap:17px;align-items:center;padding:17px 18px;background:white;border:1px solid #dce7ed;border-radius:13px;min-width:0;min-height:145px;transition:background .18s,border-color .18s,box-shadow .18s}
+.care-directory-card:hover{background:#fafdff;border-color:#96b7cb;box-shadow:0 7px 20px #0d497b0b}
+.care-icon-tile{position:relative;display:grid;place-items:center;width:88px;aspect-ratio:1;border-radius:11px;background:radial-gradient(circle at 40% 35%,#fff 0%,#e5f0f6 90%);border:1px solid #e5edf2}
+.care-icon-tile img{width:54px;height:54px;object-fit:contain}
+.care-icon-tile>span{position:absolute;left:8px;top:5px;font-size:9px;font-weight:700;color:#527488}
+.care-directory-card[data-care-group=Obstetrics] .care-icon-tile{background:radial-gradient(circle at 40% 35%,#fffcf9,#f6e5db);border-color:#f1e4dc}
+.care-directory-card[data-care-group=Infertility] .care-icon-tile{background:radial-gradient(circle at 40% 35%,#fafffd,#dceee8);border-color:#dcebe6}
+.care-card-copy{min-width:0}
+.care-card-label{display:block;font-size:10px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:#28618a;margin-bottom:5px}
+.care-card-copy h3{font-size:clamp(17px,1.65vw,22px);font-weight:650;line-height:1.23;letter-spacing:-.025em;margin-bottom:7px}
+.care-card-copy p{font-size:13px;color:#536571;line-height:1.55}
+.care-card-arrow{width:30px;height:30px;display:grid;place-items:center;color:#0b4679;border:1px solid #d7e4ec;border-radius:50%;transition:background .18s,color .18s}
+.care-card-arrow svg{width:16px;height:16px}
+.care-directory-card:hover .care-card-arrow{background:#0b4679;color:white;border-color:#0b4679}
+.care-directory-note{display:flex;align-items:center;gap:10px;margin-top:20px;padding:15px 18px;background:#f2f6f9;border-radius:9px;color:#506775;font-size:13px}
+.care-note-dot{width:8px;height:8px;flex:0 0 8px;border-radius:50%;background:#e4b340}
+.care-directory-note a{display:inline-flex;align-items:center;gap:7px;margin-left:auto;flex-shrink:0;color:#0b4679;font-weight:700}
+.care-directory-note a svg{width:16px;height:16px}
+.visit-planner-section{background:#fff}
+.visit-planner{display:grid;grid-template-columns:minmax(0,.73fr) minmax(0,1.27fr);gap:0;background:#f4f8fa;border:1px solid #dde8ee;border-radius:18px;overflow:hidden}
+.planner-intro{padding:clamp(24px,3.1vw,43px);border-right:1px solid #dbe7ee;background:linear-gradient(145deg,#eef5f9,#fafcfd)}
+.planner-intro h2{font-size:clamp(34px,3.5vw,49px);margin-bottom:12px}
+.planner-intro>p{max-width:380px;font-size:14px;margin-bottom:20px}
+.planner-photo{background:#e6edf1;border-radius:10px;overflow:hidden;margin:0 0 17px;max-width:320px}
+.planner-photo img{width:100%;aspect-ratio:1.6;object-fit:contain;object-position:center;background:#e7eef2}
+.planner-intro>.textlink{display:inline-block;font-size:12px}
+.planner-schedule{background:white;padding:clamp(23px,3vw,40px);min-width:0}
+.planner-schedule-head{display:flex;align-items:start;justify-content:space-between;gap:15px;margin-bottom:23px}
+.planner-schedule-head .eyebrow{font-size:9px;margin-bottom:6px}
+.planner-schedule-head h3{font-size:clamp(21px,2vw,27px);font-weight:600}
+.planner-week-label{display:inline-block;flex-shrink:0;padding:5px 9px;background:#eaf3f8;color:#184d72;border-radius:999px;font-size:11px;font-weight:700;white-space:nowrap}
+.planner-day-buttons{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-bottom:23px}
+.planner-day-buttons button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;min-width:0;min-height:65px;border:1px solid #dbe6ed;background:#f8fbfc;color:#244f6d;border-radius:8px;padding:10px 3px;font-size:13px;font-weight:650}
+.planner-day-buttons button small{color:#607986;font-size:9px;font-weight:500;line-height:1}
+.planner-day-buttons button:hover{border-color:#8bb3ce;background:#edf5fa}
+.planner-day-buttons button[aria-pressed=true]{background:#0b4679;color:white;border-color:#0b4679}
+.planner-day-buttons button[aria-pressed=true] small{color:#e6eff7}
+.plan-day-panel{margin-bottom:16px}
+.plan-day-heading{display:flex;align-items:center;justify-content:space-between;gap:9px;border-bottom:1px solid #e2eaf0;padding:0 0 9px}
+.plan-day-heading h3{font-size:18px;color:#193b55}.plan-day-heading>span{color:#627984;font-size:11px}
+.plan-slot{display:grid;grid-template-columns:83px minmax(0,1fr) auto;align-items:center;gap:11px;padding:16px 0;border-bottom:1px solid #e3eaf0}
+.plan-slot-time{font-size:16px;color:#0b4679;font-weight:700;white-space:nowrap}
+.plan-slot-clinic strong,.plan-slot-clinic>span{display:block}
+.plan-slot-clinic strong{font-size:14px;line-height:1.3}
+.plan-slot-clinic>span{font-size:11px;color:#617782;margin-top:5px}
+.plan-slot-clinic>span a{text-decoration:underline;text-underline-offset:3px;color:#0b4679}
+.plan-slot-call{display:flex;align-items:center;justify-content:center;gap:6px;background:#eaf2f7;color:#0b4679;min-height:40px;padding:8px 10px;border-radius:6px;font-size:11px;font-weight:700;white-space:nowrap}
+.plan-slot-call:hover{background:#0b4679;color:white}
+.plan-slot-call svg{width:15px;height:15px}
+.plan-empty{padding:15px 0;font-size:13px}
+.planner-disclaimer{font-size:12px;color:#607581;line-height:1.5;margin:15px 0}
+.planner-directory-link{display:inline-flex;align-items:center;gap:7px;color:#0b4679;font-weight:700;font-size:13px}
+.planner-directory-link svg{width:16px;height:16px}
+@media(max-width:1000px){.care-directory-card{grid-template-columns:72px minmax(0,1fr) 26px;gap:12px;padding:15px;min-height:142px}.care-icon-tile{width:72px}.care-icon-tile img{width:45px;height:45px}.care-card-arrow{width:26px;height:26px}.visit-planner{grid-template-columns:minmax(0,.65fr) minmax(0,1.35fr)}}
+@media(max-width:850px){.care-directory-heading{gap:16px;grid-template-columns:1fr;margin-bottom:22px}.care-directory-heading>div:last-child{justify-self:start;max-width:650px}.care-directory-grid{gap:10px}.care-directory-card{grid-template-columns:62px minmax(0,1fr);gap:12px;align-items:start;min-height:145px}.care-icon-tile{width:62px}.care-icon-tile img{width:40px;height:40px}.care-card-arrow{grid-column:2;justify-self:end}.care-card-copy p{font-size:12px}.visit-planner{grid-template-columns:1fr}.planner-intro{border-right:0;border-bottom:1px solid #dbe7ee}.planner-intro>p{max-width:580px}.planner-photo{max-width:270px}.planner-schedule{padding:25px}}
+@media(max-width:580px){.care-directory-heading h2{font-size:38px}.care-directory-heading p{font-size:14px}.care-filter-buttons{gap:5px}.care-filter-buttons button{padding:7px 10px;font-size:11px;min-height:36px}.care-filter-buttons button small{font-size:9px;min-width:16px;min-height:16px}.care-directory-grid{grid-template-columns:1fr;gap:10px}.care-directory-card{grid-template-columns:68px minmax(0,1fr) 25px;gap:10px;align-items:center;padding:13px;min-height:125px}.care-icon-tile{width:68px}.care-card-arrow{grid-column:auto;justify-self:end;width:25px;height:25px}.care-card-copy h3{font-size:18px}.care-card-label{font-size:9px}.care-card-copy p{font-size:12px}.care-directory-note{align-items:flex-start;flex-wrap:wrap;padding:13px;font-size:12px}.care-note-dot{margin-top:5px}.care-directory-note>span:nth-child(2){flex:1;min-width:200px}.care-directory-note a{margin-left:18px}.visit-planner{border-radius:13px}.planner-intro,.planner-schedule{padding:20px 16px}.planner-photo{max-width:100%}.planner-photo img{aspect-ratio:1.8}.planner-schedule-head{gap:8px;margin-bottom:16px}.planner-schedule-head h3{font-size:22px}.planner-week-label{font-size:10px}.planner-day-buttons{gap:4px;margin-bottom:19px}.planner-day-buttons button{font-size:11px;min-height:56px;padding:8px 2px}.planner-day-buttons button small{font-size:8px}.plan-slot{grid-template-columns:69px minmax(0,1fr) 37px;gap:8px}.plan-slot-time{font-size:14px}.plan-slot-clinic strong{font-size:13px}.plan-slot-call{padding:8px;min-height:39px}.plan-slot-call span{display:none}.plan-slot-call svg{width:17px;height:17px}}
+@media(prefers-reduced-motion:reduce){.care-directory-card,.care-card-arrow{transition:none}}
