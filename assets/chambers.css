@@ -71,3 +71,19 @@
 .selected-clinic{background:#f3ebf4;border-radius:12px}
 @media(max-width:750px){.chamber-heading{gap:16px;margin-bottom:23px}.chamber-grid{gap:13px}.chamber-card{padding:18px}}
 @media(max-width:560px){.chamber-directory{padding-block:40px}.chamber-card{padding:19px;border-radius:16px}.chamber-heading h2{font-size:36px}.chamber-call{min-height:56px}}
+
+/* Airy chamber finder with a softer gradient than the hero.
+   Preserve the direct call contrast and the existing 2x2 layout. */
+.chamber-directory{
+  background:radial-gradient(ellipse at 90% 4%,#ead7f0a6 0%,#f8f1f890 40%,#fdfbfd 76%);
+}
+.chamber-card{
+  background:linear-gradient(155deg,#fff 0%,#fff 62%,#faf6fb 100%);
+  border-color:#e5dbe8;box-shadow:0 4px 16px #543c5b06;
+}
+.chamber-pin{background:linear-gradient(135deg,#eee2f3,#dbc3e6)}
+.chamber-hours{background:linear-gradient(135deg,#f8f2f8 0%,#f0e6f2 100%);border-color:#e8dceb}
+.chamber-call{background:linear-gradient(110deg,#4d3b59,#6b527a);color:white}
+.chamber-call:hover{background:#3b3442}
+.appointment-choice{background:linear-gradient(145deg,#f2e5f3 0%,#fff 57%);border-color:#e5dbe8}
+.selected-clinic{background:linear-gradient(135deg,#f6edf7,#eee1f2)}

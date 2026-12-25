@@ -211,3 +211,42 @@ button:focus-visible,a:focus-visible,select:focus-visible{outline-color:#765c86}
 @media(max-width:1100px){.nav{gap:12px}.header .wrap{gap:12px}.brand strong{font-size:19px}.header .btn{font-size:12px;padding-inline:13px;gap:8px}}
 @media(max-width:850px){.header .wrap{min-height:68px}.nav{background:#fdfbfd}.nav a{font-size:15px}.section-head{gap:17px;margin-bottom:24px}.section{padding-block:48px}.footer-grid{gap:24px}.department-content{padding:20px}}
 @media(max-width:560px){body{font-size:15px}.wrap{padding-inline:20px}.section{padding-block:40px}.topline .wrap{padding-block:7px}.brandmark{width:38px;height:38px}.brand strong{font-size:19px}.brand span{font-size:8px;letter-spacing:.05em}.header .wrap{min-height:65px}.page-intro h1{font-size:42px}.page-intro .lead{font-size:16px}.department-content h3,.home-care-grid .department-content h3{font-size:25px}.home-care-grid .department-art{height:142px}.department-card{border-radius:15px}.footer{padding-block:38px 20px}}
+
+/* Reference-inspired gradient system: directional mauve, warm blush,
+   concentrated lilac glow and deep plum. Keep text and controls legible. */
+:root{
+  --gradient-hero:linear-gradient(115deg,#aa98b1 0%,#c7b5cd 38%,#e8d9e9 79%,#f3e9f2 100%);
+  --gradient-blush:linear-gradient(168deg,#ece2eb 0%,#f5edf4 55%,#fdfbfd 100%);
+  --gradient-mauve:linear-gradient(135deg,#dfd0e3 0%,#f0e5ef 56%,#faf5fa 100%);
+  --gradient-glow:radial-gradient(ellipse at 50% 52%,#dcb1ed 0%,#ecd1f5 24%,#f8ecfa 50%,#fdfbfd 77%);
+  --gradient-ink:linear-gradient(122deg,#332d3a 0%,#59445f 58%,#7b6483 100%);
+}
+.topline{background:linear-gradient(100deg,#403745,#5d4b65 72%,#6f5978)}
+/* Let the page retain a quiet off-white base instead of tinting every surface. */
+body{background:#fdfbfd}
+.page-intro{background:radial-gradient(ellipse at 95% 12%,#e3cfe972 0%,#f5ecf570 30%,#fdfbfd00 72%)}
+.sage{background:var(--gradient-blush)}
+.peach{background:linear-gradient(155deg,#f3e6e8 0%,#faf4f4 60%,#fdfbfd 100%)}
+.dark{background:var(--gradient-ink)}
+.dark .eyebrow,.dark .chip{color:#f0dbf7}
+.dark .textlink,.dark .muted,.dark p{color:#fff}
+.footer{background:linear-gradient(150deg,#e9dce9 0%,#f3ebf2 55%,#f9f5f8 100%)}
+.department-art{
+  background:radial-gradient(ellipse at 53% 49%,#f8effc 0%,#e9d4ef 47%,#d6c1e1 100%);
+}
+.department-art.tone-1{
+  background:linear-gradient(145deg,#e7e1f1 0%,#d8c9e5 58%,#f2ebf7 100%);
+}
+.department-art.tone-2{
+  background:linear-gradient(135deg,#f5e3e7 0%,#e8cbd8 58%,#f5ecf0 100%);
+}
+.department-art.tone-3{
+  background:radial-gradient(ellipse at 43% 40%,#fbf5ef 0%,#ebd9e6 56%,#d9c6dd 100%);
+}
+.department-art-ring{opacity:.25}
+.department-card{box-shadow:0 3px 14px #48375006}
+.department-card:hover{box-shadow:0 10px 26px #48375012}
+.department-number{color:#51435a}
+.treatment-hero-art{background:var(--gradient-glow);border-color:#e4d5eb}
+.sidebar .department-detail-art{background:var(--gradient-glow)}
+.mobilebar{background:linear-gradient(115deg,#3b3442,#554361)}

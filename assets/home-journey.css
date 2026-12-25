@@ -276,3 +276,103 @@
 @media(max-width:1000px){.care-hero-grid{gap:26px}.care-hero .client-hero-quote{font-size:clamp(38px,5vw,55px)}}
 @media(max-width:850px){.journey-home .header .wrap{min-height:68px}.journey-home .section{padding-block:48px}.care-hero{padding-top:12px}.care-hero>.wrap{margin-inline:14px;border-radius:22px;padding-inline:clamp(20px,4vw,38px);padding-top:18px}.care-hero-grid{grid-template-columns:1fr;gap:28px;padding:30px 0}.care-hero .client-hero-quote{font-size:clamp(39px,7vw,58px)}.care-hero-visual{max-width:none}.care-hero-rail>a{padding-block:16px}.care-section-heading{gap:16px}.tail-heading h2,.questions-intro h2{font-size:43px}}
 @media(max-width:560px){.journey-home .header .wrap{min-height:65px}.journey-home .section{padding-block:40px}.care-hero>.wrap{margin-inline:10px;padding-inline:18px;border-radius:19px;padding-top:16px}.care-hero-grid{padding:24px 0;gap:23px}.care-hero .client-hero-quote{font-size:clamp(36px,9.2vw,48px);margin:14px 0 17px}.care-hero-lead{font-size:15px}.care-hero-visual{padding:12px;border-radius:16px}.care-doctor figcaption{padding:15px}.hero-programmes>div{padding:10px}.care-hero-rail>a{padding-block:13px}.care-hero-rail strong{font-size:20px}.journey-home .home-care-grid .department-content h3{font-size:25px}.journey-home .home-care-grid .department-art{height:142px}.tail-heading h2,.questions-intro h2{font-size:36px}.contact-panel{border-radius:20px}}
+
+/* Distinct section gradients drawn from the supplied Alden reference.
+   Each gradient has a purpose: directional hero, blush services,
+   focused illustration halo, and a dark-to-mauve consultation finish. */
+.care-hero{padding-top:clamp(12px,1.8vw,24px)}
+.care-hero>.wrap{
+  position:relative;isolation:isolate;overflow:hidden;
+  background:var(--gradient-hero);
+  border-color:#d4c3da;border-radius:clamp(22px,2.4vw,34px);
+  box-shadow:0 10px 35px #47344f09;
+}
+.care-hero>.wrap:before{
+  content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:radial-gradient(ellipse at 90% 18%,#fff8fc88 0%,#fff8fc00 55%);
+}
+.care-hero-top{border-color:#57435f35;color:#302636}
+.care-hero-top a,.care-hero-top a:hover{color:#302636}
+.care-hero-top i{background:#493550;box-shadow:0 0 0 4px #49355015}
+.care-hero .care-kicker{
+  color:#35273d;background:#f9f2fa90;display:table;border-radius:999px;
+  padding:7px 12px;letter-spacing:.085em;
+}
+.care-hero .client-hero-quote{color:#251e2c;font-weight:500;line-height:1.06}
+.care-hero .client-hero-quote em{color:#48344f;font-style:normal;font-weight:400}
+.care-hero-lead{color:#342a3b}
+.care-hero .care-primary{background:#e8c9f5;color:#302237;border-color:#e8c9f5;box-shadow:0 5px 20px #4c315c14}
+.care-hero .care-primary:hover{background:#f1d9fb;color:#302237;border-color:#f1d9fb}
+.care-hero .care-secondary{background:#f9f3fa60;color:#34283b;border-color:#65536d70}
+.care-hero .care-secondary:hover{background:#fff}
+.care-hero-visual{
+  background:linear-gradient(145deg,#faf5fa55 0%,#faf3f9bb 100%);
+  border-color:#ffffff72;box-shadow:0 8px 28px #4d35570e;
+}
+.hero-visual-index,.hero-practice-note{color:#493c50}
+.care-doctor{box-shadow:none;background:#fff}
+.care-doctor>img{background:#e7d9e9}
+.care-doctor figcaption{background:linear-gradient(115deg,#fff 0%,#f7eff8 100%)}
+.hero-programmes>div{background:#fff9;border-color:#ffffffa0;box-shadow:none}
+.hero-programmes strong{color:#554361}
+.hero-programmes span{color:#4f4357}
+.care-hero-rail{border-top-color:#57435f35}
+.care-hero-rail>a{border-right-color:#57435f30;color:#302636}
+.care-hero-rail>a:hover{background:#ffffff55}
+.care-hero-rail small,.care-hero-rail .rail-number,.care-hero-rail .rail-arrow{color:#49384f}
+.care-journey{
+  background:radial-gradient(ellipse at 68% 50%,#f0d6f650 0%,#fcf7fc80 37%,#fdfbfd 74%);
+}
+.care-studio{background:#fff;border-color:#eadfeb;box-shadow:0 10px 35px #50315c07}
+.care-options{background:linear-gradient(160deg,#e9deee 0%,#f8f1f8 78%)}
+.care-option[aria-selected="true"]{background:#fff;border-color:#ddcbe4;box-shadow:0 4px 16px #5b4a6709}
+.care-panel{background:#fff}
+.care-visual{
+  background:radial-gradient(ellipse at 50% 53%,#d8a8ef 0%,#e6c1f4 23%,#f4e1f9 49%,#fcf8fc 78%);
+  border-color:#eadced;
+}
+.visual-obstetrics{background:radial-gradient(ellipse at 50% 54%,#d6b4ed 0%,#e9d0f4 29%,#f7edf9 55%,#fdfbfd 80%)}
+.visual-gynaecology{background:radial-gradient(ellipse at 50% 53%,#dfa8e7 0%,#ebc8ed 26%,#f9eaf5 54%,#fdfbfd 80%)}
+.visual-infertility{background:radial-gradient(ellipse at 50% 53%,#cdb1ee 0%,#dfcef8 29%,#f3eafa 55%,#fdfbfd 80%)}
+.care-visual svg{filter:drop-shadow(0 12px 12px #77558c24)}
+/* Wide soft-blush field around all eight cards; no slider. */
+.journey-home .treatment-showcase{
+  background:linear-gradient(154deg,#e9dce9 0%,#f2e7ef 43%,#fcf9fb 100%);
+}
+.journey-home .treatment-showcase .section-head{margin-bottom:clamp(25px,3vw,44px)}
+.journey-home .treatment-showcase .department-card{border-color:#e6d9e8;background:#fff;box-shadow:0 5px 18px #533c5c08}
+.journey-home .treatment-showcase .department-art{height:clamp(128px,12.8vw,173px)}
+.journey-home .treatment-showcase .department-content{padding:20px 18px 18px}
+.journey-home .treatment-showcase .department-card:hover{border-color:#baa2c5;box-shadow:0 10px 25px #533c5c15}
+.journey-home .section.dark.philosophy-section{
+  background:linear-gradient(125deg,#3b3442 0%,#53445e 53%,#806b87 100%);
+}
+.philosophy-section .quote-portrait img{border:4px solid #f0e0f3}
+.doctor-profile-section{background:radial-gradient(ellipse at 26% 49%,#ead8ef8a 0%,#fbf6fb 40%,#fdfbfd 75%)}
+.journey-home .professional-story{background:linear-gradient(180deg,#fdfbfd 0%,#f8f2f7 65%,#fdfbfd 100%)}
+.story-panel{background:linear-gradient(135deg,#fff 0%,#f5eaf4 100%)}
+.patient-voices{background:linear-gradient(145deg,#eae0eb 0%,#f3ebf3 50%,#fcf8fb 100%)}
+.voice-stage{background:linear-gradient(140deg,#51435c 0%,#796189 58%,#ab8eb9 100%)}
+.voice-stage.story-ob{background:linear-gradient(140deg,#574461 0%,#856d9a 56%,#c4a8d4 100%)}
+.voice-stage.story-third{background:linear-gradient(140deg,#5a4459 0%,#997a97 56%,#c8a9bd 100%)}
+.care-questions{background:radial-gradient(ellipse at 0% 35%,#f2e5f3 0%,#fdfbfd 65%)}
+.contact-panel{
+  background:radial-gradient(ellipse at 92% 0%,#8a6e96a0 0%,#6f557b00 57%),linear-gradient(120deg,#332c3a 0%,#554061 58%,#786184 100%);
+}
+.contact-content{background:transparent}
+.contact-decoration{opacity:.55}
+.contact-main{background:#e4c4f3;color:#302237}
+.contact-main:hover{background:#f0d9fa}
+.journey-home .footer{background:linear-gradient(150deg,#e8dbe9 0%,#f4eaf3 66%,#faf6fa 100%)}
+@media(max-width:850px){
+  .care-hero>.wrap{background:linear-gradient(150deg,#b5a0bd 0%,#ddcbe0 45%,#f2e8f1 100%)}
+  .care-hero-visual{background:#ffffff50}
+  .care-journey{background:radial-gradient(ellipse at 50% 65%,#f0d6f648 0%,#fdfbfd 73%)}
+  .care-hero-rail>a{border-bottom-color:#57435f30}
+}
+@media(max-width:560px){
+  .care-hero .client-hero-quote{font-size:clamp(35px,9vw,48px)}
+  .care-hero .care-kicker{font-size:9px;padding:6px 9px}
+  .care-hero>.wrap{border-radius:20px}
+  .journey-home .treatment-showcase .department-art{height:145px}
+}
