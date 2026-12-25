@@ -186,3 +186,12 @@
 .patient-source-links a:hover{background:#e2f2ed}
 @media(max-width:900px){.journey-home .patient-voices .voice-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:650px){.journey-home .patient-voices .voice-grid{grid-template-columns:1fr}.patient-source-strip{padding:15px;gap:14px}.patient-source-intro{min-width:0}.patient-source-links{width:100%}.patient-source-links a{flex:1;justify-content:space-between}.journey-home .patient-voices .voice-copy{padding:19px}}
+
+/* Client-approved hero quote and distinct fellowship/diploma credentials. */
+.care-hero .client-hero-quote{font-size:clamp(42px,4.7vw,72px);line-height:1.06;letter-spacing:-.055em;margin:18px 0 22px}
+.care-hero .client-hero-quote em{display:inline;color:#087c80;font-weight:inherit}
+.hero-programmes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}
+.hero-programmes>div{display:flex;flex-direction:column;gap:5px;padding:14px;background:#fff;border:1px solid #d0e4df;border-radius:10px;min-width:0}
+.hero-programmes strong{font-size:22px;color:#086d77;line-height:1.1;letter-spacing:-.025em}
+.hero-programmes span{font-size:11px;line-height:1.45;color:#385a60}
+@media(max-width:580px){.care-hero .client-hero-quote{font-size:clamp(36px,9.5vw,51px);line-height:1.07}.hero-programmes>div{padding:11px}.hero-programmes strong{font-size:19px}.hero-programmes span{font-size:11px}}

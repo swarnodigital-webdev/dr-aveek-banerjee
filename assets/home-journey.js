@@ -50,7 +50,7 @@
       cards.forEach(card=>card.hidden=key!=='all'&&card.dataset.visitArea!==key);
     }
     filters.forEach(button=>button.addEventListener('click',()=>filter(button.dataset.visitFilter)));
-    filter('Kalyani');
+    filter('all');
   }
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',initPatientSections);else initPatientSections();
 })();
