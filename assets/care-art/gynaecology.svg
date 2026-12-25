@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="280" viewBox="0 0 360 280" fill="none" aria-hidden="true">
+<defs>
+  <linearGradient id="pale" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f5fcff"/><stop offset=".48" stop-color="#c1dce9"/><stop offset="1" stop-color="#7facc6"/></linearGradient>
+  <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b6ddeb"/><stop offset=".48" stop-color="#5d9dc0"/><stop offset="1" stop-color="#23638d"/></linearGradient>
+  <linearGradient id="rose" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffe9e2"/><stop offset=".54" stop-color="#eab5ac"/><stop offset="1" stop-color="#cb837b"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff2c2"/><stop offset=".5" stop-color="#f4c44b"/><stop offset="1" stop-color="#dca02a"/></linearGradient>
+  <linearGradient id="white" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#e7f0f6"/></linearGradient>
+  <radialGradient id="halo"><stop stop-color="#e4eff6"/><stop offset=".7" stop-color="#e4eff6" stop-opacity=".52"/><stop offset="1" stop-color="#e4eff6" stop-opacity="0"/></radialGradient>
+  <radialGradient id="ground"><stop stop-color="#315978" stop-opacity=".23"/><stop offset="1" stop-color="#315978" stop-opacity="0"/></radialGradient>
+  <filter id="depth" x="-.25" y="-.25" width="1.5" height="1.6" color-interpolation-filters="sRGB"><feDropShadow dx="1.5" dy="3.2" stdDeviation="2.4" flood-color="#153e5a" flood-opacity=".19"/></filter>
+</defs>
+<ellipse cx="180" cy="128" rx="160" ry="126" fill="url(#halo)"/>
+<ellipse cx="180" cy="244" rx="114" ry="21" fill="url(#ground)"/>
+<circle cx="278" cy="48" r="7" fill="#f4c44b" opacity=".85"/><circle cx="68" cy="191" r="3.8" fill="#9abed4" opacity=".8"/>
+<g transform="translate(180 133) rotate(-6) scale(2.75) translate(-52 -52)" stroke="#245576" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" filter="url(#depth)"><path d="M42 40c-7-14-22-14-28-3-5 9 4 17 12 14 6-2 8-7 9-12M62 40c7-14 22-14 28-3 5 9-4 17-12 14-6-2-8-7-9-12" fill="url(#pale)"/><path d="M35 33c5 6 11 9 17 9s12-3 17-9l-7 26-6 9v15h-8V68l-6-9z" fill="url(#rose)"/><path d="M46 48q6 8 12 0" stroke="#aa645e"/><path d="M79 67v14m-7-7h14" stroke="#27749a" stroke-width="5"/></g>
+</svg>

@@ -15,6 +15,8 @@ const dialog=document.querySelector(".gallery-dialog");if(dialog&&typeof dialog.
     row.hidden=false;
     const selectCare=button=>{
       const key=button.dataset.careFilter;
+      const grid=row.parentElement.querySelector(".bento-care-grid");
+      if(grid)grid.dataset.careView=key==="all"?"all":"filtered";
       buttons.forEach(b=>b.setAttribute("aria-pressed",String(b===button)));
       let visible=0;
       cards.forEach(card=>{card.hidden=key!=="all"&&card.dataset.careGroup!==key;if(!card.hidden)visible++});
