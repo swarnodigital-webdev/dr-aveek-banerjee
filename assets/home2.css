@@ -127,17 +127,20 @@ h1,h2,h3,p{margin:0}h1,h2{font-family:var(--serif);font-weight:400;letter-spacin
 .testimonials-section .video-play:hover .video-thumbnail{transform:scale(1.035)}
 @media(prefers-reduced-motion:reduce){.testimonials-section .video-thumbnail{transition:none}.testimonials-section .video-play:hover .video-thumbnail{transform:none}}
 
-/* Image-led editorial bento for the eight medical specialties.
-   Independent Home 2 section only; retain the approved medical palette. */
-.care-directory-section{background:linear-gradient(160deg,#edf3f7 0%,#f4f7f9 58%,#f8fafb 100%);border-block:1px solid #e3ebf0}
-.care-directory-section .care-directory-heading{margin-bottom:30px}
-.care-directory-section .care-filter-row{border-bottom:0;padding-bottom:0;margin-bottom:22px}
-.care-directory-section .care-filter-buttons button{background:#ffffffa0}
+
+/* Compact, image-led treatment bento. Three desktop rows instead of four.
+   Original medical blue / white / gold palette and all eight destinations retained. */
+.home2 .care-directory-section{padding-block:clamp(34px,4vw,58px);background:linear-gradient(155deg,#edf3f7 0%,#f7f9fb 88%);border-block:1px solid #e3ebf0}
+.care-directory-section .care-directory-heading{margin-bottom:19px;gap:24px}
+.care-directory-section .care-directory-heading h2{font-size:clamp(32px,3.4vw,45px);line-height:1.08}
+.care-directory-section .care-directory-heading p{font-size:13px;line-height:1.55;margin-bottom:8px}
+.care-directory-section .care-filter-row{border-bottom:0;padding-bottom:0;margin-bottom:14px}
+.care-directory-section .care-filter-buttons button{background:#ffffffbd;min-height:35px;padding:7px 12px;font-size:12px}
 .care-directory-section .care-filter-buttons button[aria-pressed=true]{background:var(--blue)}
 .care-directory-section .bento-care-grid{
-  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
-  grid-template-areas:"preg fertility fertility" "preg gyn menstrual" "lap lap endo" "fib hyst hyst";
-  grid-auto-rows:minmax(224px,auto);gap:12px;align-items:stretch
+ display:grid;grid-template-columns:repeat(4,minmax(0,1fr));
+ grid-template-areas:"preg fertility fertility gyn" "preg menstrual lap lap" "endo fib hyst hyst";
+ grid-auto-rows:minmax(168px,auto);gap:10px;align-items:stretch
 }
 .bento-care-card[data-care-area=preg]{grid-area:preg}
 .bento-care-card[data-care-area=fertility]{grid-area:fertility}
@@ -148,79 +151,79 @@ h1,h2,h3,p{margin:0}h1,h2{font-family:var(--serif);font-weight:400;letter-spacin
 .bento-care-card[data-care-area=fib]{grid-area:fib}
 .bento-care-card[data-care-area=hyst]{grid-area:hyst}
 .care-directory-section .bento-care-card{
-  position:relative;isolation:isolate;overflow:hidden;display:grid;
-  grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);grid-template-rows:1fr;
-  align-items:center;gap:0;padding:23px 18px 23px 23px;min-width:0;min-height:224px;
-  border:1px solid #e2e9ee;border-radius:17px;background:#fff;
-  box-shadow:0 4px 18px #123e5d05;transition:border-color .2s,box-shadow .2s,transform .2s;
+ position:relative;isolation:isolate;overflow:hidden;display:grid;
+ grid-template-columns:minmax(0,1.17fr) minmax(0,.83fr);grid-template-rows:auto minmax(0,1fr);
+ align-items:center;gap:0 6px;padding:15px 13px 13px 15px;min-width:0;min-height:168px;
+ border:1px solid #e1e9ef;border-radius:13px;background:#fff;
+ box-shadow:0 3px 12px #123e5d04;transition:border-color .18s,box-shadow .18s,transform .18s
 }
-.care-directory-section .bento-care-card:hover{border-color:#b3cbda;background:#fff;box-shadow:0 9px 24px #0b467911;transform:translateY(-2px)}
-.care-directory-section .bento-care-card .care-card-copy{grid-column:1;grid-row:1;min-width:0;position:relative;z-index:1;align-self:center;padding-right:2px}
+.care-directory-section .bento-care-card:hover{border-color:#b4cddd;background:#fff;box-shadow:0 7px 18px #0b467910;transform:translateY(-2px)}
+.care-directory-section .bento-care-card .care-card-copy{display:contents}
+.care-directory-section .bento-care-card .care-card-label{grid-column:1/-1;grid-row:1;align-self:start;padding-right:24px;font-size:8px;line-height:1.35;font-weight:700;letter-spacing:.075em;color:#386782;margin:0}
+.care-directory-section .bento-care-card .care-card-copy h3{
+ grid-column:1/-1;grid-row:2;align-self:start;padding:6px 23px 0 0;
+ font-family:var(--sans);font-size:clamp(15px,1.35vw,19px);font-weight:650;line-height:1.15;letter-spacing:-.03em;margin:0
+}
+.care-directory-section .bento-care-card .care-card-copy p{
+ grid-column:1;grid-row:3;align-self:center;font-size:12px;line-height:1.45;color:#536571;margin:0;padding:5px 0 0
+}
 .care-directory-section .bento-care-card .bento-art{
-  grid-column:2;grid-row:1;align-self:stretch;display:flex;align-items:center;justify-content:center;
-  position:relative;width:auto;height:auto;min-width:0;aspect-ratio:auto;border:0;border-radius:0;background:none!important;
+ grid-column:2;grid-row:3;align-self:center;display:flex;align-items:center;justify-content:center;
+ position:relative;width:auto;height:auto;min-width:0;aspect-ratio:auto;border:0;border-radius:0;background:none!important
 }
-.care-directory-section .bento-art img{
-  display:block;width:100%;height:auto;max-width:none;object-fit:contain;
-  transform:scale(1.06);transition:transform .32s cubic-bezier(.2,.75,.3,1)
-}
-.care-directory-section .bento-care-card:hover .bento-art img{transform:scale(1.11) translateY(-3px)}
-.care-directory-section .bento-care-card .care-card-label{font-size:9px;font-weight:700;letter-spacing:.085em;line-height:1.4;color:#376988;margin-bottom:8px}
-.care-directory-section .bento-care-card .care-card-copy h3{font-family:var(--sans);font-size:clamp(18px,1.65vw,23px);font-weight:650;letter-spacing:-.04em;line-height:1.16;margin-bottom:10px;overflow-wrap:normal}
-.care-directory-section .bento-care-card .care-card-copy p{font-size:13px;line-height:1.55;color:#536571}
+.care-directory-section .bento-art img{display:block;width:100%;height:auto;max-width:none;object-fit:contain;transform:scale(1.12);transition:transform .25s ease}
+.care-directory-section .bento-care-card:hover .bento-art img{transform:scale(1.16)}
 .care-directory-section .bento-care-card .care-card-arrow{
-  position:absolute;right:12px;top:12px;grid-column:auto;grid-row:auto;width:30px;height:30px;
-  border-color:#e0e9ee;background:#f2f7fa;color:var(--blue);z-index:2
+ position:absolute;right:9px;top:9px;grid-column:auto;grid-row:auto;width:25px;height:25px;
+ border-color:#e1e9ee;background:#f3f7fa;color:var(--blue);z-index:2
 }
+.care-directory-section .bento-care-card .care-card-arrow svg{width:13px;height:13px}
 .care-directory-section .bento-care-card:hover .care-card-arrow{background:var(--blue);color:white;border-color:var(--blue)}
-.care-directory-section .bento-wide{grid-template-columns:minmax(0,1fr) minmax(0,1fr);padding:25px 26px 25px 29px}
-.care-directory-section .bento-wide .care-card-copy{max-width:340px}
-.care-directory-section .bento-wide .care-card-copy h3{font-size:clamp(25px,2.7vw,37px);line-height:1.1}
-.care-directory-section .bento-wide .care-card-copy p{font-size:14px;max-width:330px}
-.care-directory-section .bento-wide .bento-art img{width:min(100%,310px);transform:scale(1.06)}
-.care-directory-section .bento-wide:hover .bento-art img{transform:scale(1.11) translateY(-3px)}
-.care-directory-section .bento-tall{
-  grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) auto;
-  align-items:stretch;padding:23px 25px 28px;
-  background:linear-gradient(165deg,#fff 0%,#fff 75%,#f9fcfe 100%)
-}
-.care-directory-section .bento-tall .bento-art{grid-column:1;grid-row:1;min-height:220px;align-self:stretch;display:flex;align-items:center}
-.care-directory-section .bento-tall .bento-art img{width:min(100%,335px);transform:scale(1.08)}
-.care-directory-section .bento-tall .care-card-copy{grid-column:1;grid-row:2;align-self:end;padding:6px 0 0}
-.care-directory-section .bento-tall .care-card-copy h3{font-size:clamp(28px,3vw,39px);line-height:1.08;max-width:310px}
-.care-directory-section .bento-tall .care-card-copy p{font-size:14px;max-width:290px}
-.care-directory-section .care-directory-note{margin-top:17px;background:#fff;border:1px solid #e1e9ef;border-radius:12px}
-/* Filtering must reflow visible items, never leave empty named grid areas. */
-.care-directory-section .bento-care-grid[data-care-view=filtered]{grid-template-areas:none;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:minmax(224px,auto)}
+.care-directory-section .bento-compact{grid-template-rows:auto auto minmax(0,1fr);gap:0 5px}
+.care-directory-section .bento-wide{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-rows:1fr;gap:12px;padding:15px 19px}
+.care-directory-section .bento-wide .care-card-copy,.care-directory-section .bento-tall .care-card-copy{display:block;min-width:0;grid-column:1;grid-row:1;align-self:center;padding:0}
+.care-directory-section .bento-wide .care-card-label,.care-directory-section .bento-tall .care-card-label{display:block;padding:0;margin:0 0 5px;font-size:9px}
+.care-directory-section .bento-wide .care-card-copy h3,.care-directory-section .bento-tall .care-card-copy h3{font-size:clamp(20px,1.85vw,27px);padding:0;margin:0 0 7px;line-height:1.12}
+.care-directory-section .bento-wide .care-card-copy p,.care-directory-section .bento-tall .care-card-copy p{font-size:12px;padding:0;line-height:1.5}
+.care-directory-section .bento-wide .bento-art{grid-column:2;grid-row:1;min-height:0}
+.care-directory-section .bento-wide .bento-art img{width:min(100%,210px);max-height:145px;transform:none}
+.care-directory-section .bento-wide:hover .bento-art img{transform:scale(1.035)}
+.care-directory-section .bento-tall{grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) auto;gap:0;align-items:stretch;padding:15px 17px 19px;background:linear-gradient(155deg,#fff 0%,#fff 70%,#f8fbfd 100%)}
+.care-directory-section .bento-tall .bento-art{grid-column:1;grid-row:1;min-height:0;align-self:center}
+.care-directory-section .bento-tall .bento-art img{width:min(100%,230px);max-height:210px;transform:none}
+.care-directory-section .bento-tall .care-card-copy{grid-column:1;grid-row:2;align-self:end;padding:4px 0 0}
+.care-directory-section .bento-tall .care-card-copy h3{font-size:clamp(22px,2.2vw,29px)}
+.care-directory-section .care-directory-note{margin-top:12px;padding:11px 14px;font-size:12px;background:#fff;border:1px solid #e1e9ef;border-radius:10px}
+/* All filtered cards use a uniform compact layout with no empty tracks. */
+.care-directory-section .bento-care-grid[data-care-view=filtered]{grid-template-areas:none;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:minmax(160px,auto)}
 .care-directory-section .bento-care-grid[data-care-view=filtered] .bento-care-card{
-  grid-area:auto;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);grid-template-rows:1fr;padding:23px 18px 23px 23px;min-height:224px
+ grid-area:auto;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);grid-template-rows:1fr;gap:8px;padding:15px;min-height:160px;background:#fff
 }
-.care-directory-section .bento-care-grid[data-care-view=filtered] .bento-art{grid-column:2;grid-row:1;min-height:0}
-.care-directory-section .bento-care-grid[data-care-view=filtered] .care-card-copy{grid-column:1;grid-row:1;align-self:center;padding:0}
-.care-directory-section .bento-care-grid[data-care-view=filtered] .care-card-copy h3{font-size:clamp(18px,1.65vw,23px);line-height:1.16}
-.care-directory-section .bento-care-grid[data-care-view=filtered] .care-card-copy p{font-size:13px}
-@media(max-width:1000px){
- .care-directory-section .bento-care-grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-areas:"preg fertility" "preg gyn" "menstrual lap" "endo fib" "hyst hyst";grid-auto-rows:minmax(205px,auto)}
- .care-directory-section .bento-care-card{min-height:205px;padding:20px;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr)}
- .care-directory-section .bento-wide .care-card-copy h3{font-size:clamp(22px,2.7vw,29px)}
- .care-directory-section .bento-wide .care-card-copy p{font-size:13px}
- .care-directory-section .bento-tall{grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) auto;padding:23px}
- .care-directory-section .bento-tall .care-card-copy h3{font-size:clamp(28px,3.2vw,36px)}
- .care-directory-section .bento-care-grid[data-care-view=filtered]{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:minmax(205px,auto)}
- .care-directory-section .bento-care-grid[data-care-view=filtered] .bento-care-card{min-height:205px;padding:20px}
+.care-directory-section .bento-care-grid[data-care-view=filtered] .care-card-copy{display:block;grid-column:1;grid-row:1;align-self:center;padding:0}
+.care-directory-section .bento-care-grid[data-care-view=filtered] .care-card-label{display:block;padding:0;margin:0 0 5px;font-size:8px}
+.care-directory-section .bento-care-grid[data-care-view=filtered] .care-card-copy h3{font-size:18px;line-height:1.17;padding:0;margin:0 0 7px}
+.care-directory-section .bento-care-grid[data-care-view=filtered] .care-card-copy p{padding:0;font-size:12px;line-height:1.45}
+.care-directory-section .bento-care-grid[data-care-view=filtered] .bento-art{grid-column:2;grid-row:1;min-height:0;align-self:center}
+.care-directory-section .bento-care-grid[data-care-view=filtered] .bento-art img{width:100%;max-height:130px;transform:none}
+@media(max-width:1100px){
+ .care-directory-section .bento-care-grid,.care-directory-section .bento-care-grid[data-care-view=filtered]{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-areas:none;grid-auto-rows:minmax(148px,auto)}
+ .care-directory-section .bento-care-grid .bento-care-card,.care-directory-section .bento-care-grid[data-care-view=filtered] .bento-care-card{grid-area:auto;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);grid-template-rows:1fr;padding:15px;gap:8px;min-height:148px}
+ .care-directory-section .bento-care-grid .care-card-copy{display:block;grid-column:1;grid-row:1;align-self:center;padding:0}
+ .care-directory-section .bento-care-grid .care-card-label{display:block;padding:0;margin:0 0 5px;font-size:8px}
+ .care-directory-section .bento-care-grid .care-card-copy h3{font-size:19px;line-height:1.16;margin:0 0 7px;padding:0}
+ .care-directory-section .bento-care-grid .care-card-copy p{font-size:12px;line-height:1.45;padding:0}
+ .care-directory-section .bento-care-grid .bento-art{grid-column:2;grid-row:1;min-height:0;align-self:center}
+ .care-directory-section .bento-care-grid .bento-art img{width:100%;max-height:128px;transform:none}
 }
-@media(max-width:650px){
- .care-directory-section .care-directory-heading{margin-bottom:22px}
- .care-directory-section .care-filter-row{margin-bottom:16px}
- .care-directory-section .bento-care-grid,.care-directory-section .bento-care-grid[data-care-view=filtered]{grid-template-columns:1fr;grid-template-areas:none;grid-auto-rows:auto;gap:10px}
- .care-directory-section .bento-care-grid .bento-care-card,.care-directory-section .bento-care-grid[data-care-view=filtered] .bento-care-card{grid-area:auto;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);grid-template-rows:1fr;min-height:174px;padding:18px 15px 18px 18px;border-radius:13px}
- .care-directory-section .bento-care-grid .bento-art,.care-directory-section .bento-care-grid[data-care-view=filtered] .bento-art{grid-column:2;grid-row:1;min-height:0}
- .care-directory-section .bento-care-grid .care-card-copy,.care-directory-section .bento-care-grid[data-care-view=filtered] .care-card-copy{grid-column:1;grid-row:1;align-self:center;padding:0}
- .care-directory-section .bento-care-grid .care-card-copy h3,.care-directory-section .bento-care-grid[data-care-view=filtered] .care-card-copy h3{font-size:21px;line-height:1.16;margin-bottom:8px}
- .care-directory-section .bento-care-grid .care-card-copy p,.care-directory-section .bento-care-grid[data-care-view=filtered] .care-card-copy p{font-size:12px;line-height:1.55}
- .care-directory-section .bento-care-card .care-card-label{font-size:8.5px;margin-bottom:6px}
- .care-directory-section .bento-care-card .care-card-arrow{width:25px;height:25px;right:9px;top:9px}
- .care-directory-section .bento-care-card .care-card-arrow svg{width:13px;height:13px}
- .care-directory-section .bento-care-card .bento-art img{width:100%;transform:scale(1.08)}
+@media(max-width:620px){
+ .care-directory-section .care-directory-heading{gap:12px;margin-bottom:16px}
+ .care-directory-section .care-directory-heading h2{font-size:34px}
+ .care-directory-section .care-filter-row{margin-bottom:12px}
+ .care-directory-section .bento-care-grid,.care-directory-section .bento-care-grid[data-care-view=filtered]{grid-template-columns:1fr;grid-auto-rows:auto;gap:8px}
+ .care-directory-section .bento-care-grid .bento-care-card,.care-directory-section .bento-care-grid[data-care-view=filtered] .bento-care-card{grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);min-height:123px;padding:13px 12px 13px 14px;gap:7px}
+ .care-directory-section .bento-care-grid .care-card-copy h3,.care-directory-section .bento-care-grid[data-care-view=filtered] .care-card-copy h3{font-size:17px}
+ .care-directory-section .bento-care-grid .bento-art img{max-height:106px}
+ .care-directory-section .bento-care-card .care-card-arrow{width:23px;height:23px;right:7px;top:7px}
+ .care-directory-section .bento-care-card .care-card-arrow svg{width:12px;height:12px}
 }
 @media(prefers-reduced-motion:reduce){.care-directory-section .bento-care-card,.care-directory-section .bento-art img{transition:none}.care-directory-section .bento-care-card:hover{transform:none}}

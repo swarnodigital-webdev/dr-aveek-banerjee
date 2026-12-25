@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="236" viewBox="0 0 320 236" fill="none" aria-hidden="true"><defs>
+<linearGradient id="navy" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#6aabd2"/><stop offset=".44" stop-color="#3179ab"/><stop offset="1" stop-color="#16466c"/></linearGradient>
+<linearGradient id="ice" x1=".1" y1="0" x2=".85" y2="1"><stop stop-color="#fff"/><stop offset=".45" stop-color="#eef7fc"/><stop offset="1" stop-color="#a9c9dd"/></linearGradient>
+<linearGradient id="steel" x1="0" y1="0" x2="0.8" y2="1"><stop stop-color="#fff"/><stop offset=".32" stop-color="#dce6ed"/><stop offset=".62" stop-color="#9ab6ca"/><stop offset="1" stop-color="#577c99"/></linearGradient>
+<linearGradient id="rose" x1="0" y1="0" x2=".85" y2="1"><stop stop-color="#ffe2d8"/><stop offset=".42" stop-color="#efa99e"/><stop offset="1" stop-color="#bf6d72"/></linearGradient>
+<linearGradient id="skin" x1=".1" y1="0" x2="1" y2=".9"><stop stop-color="#ffe7d7"/><stop offset=".62" stop-color="#e7b29b"/><stop offset="1" stop-color="#c8897a"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#fff1b7"/><stop offset=".5" stop-color="#f4c44b"/><stop offset="1" stop-color="#d69623"/></linearGradient>
+<radialGradient id="egg" cx=".3" cy=".25" r=".8"><stop stop-color="#fff2e7"/><stop offset=".6" stop-color="#f6c6b0"/><stop offset="1" stop-color="#d99089"/></radialGradient>
+<radialGradient id="light" cx=".48" cy=".47" r=".52"><stop stop-color="#dcebf4" stop-opacity=".88"/><stop offset=".78" stop-color="#e9f3f9" stop-opacity=".5"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<radialGradient id="ground"><stop stop-color="#315776" stop-opacity=".22"/><stop offset="1" stop-color="#315776" stop-opacity="0"/></radialGradient>
+<filter id="shadow" x="-.25" y="-.25" width="1.5" height="1.6" color-interpolation-filters="sRGB"><feDropShadow dx="1" dy="5" stdDeviation="5" flood-color="#264f71" flood-opacity=".16"/></filter>
+</defs><ellipse cx="160" cy="116" rx="153" ry="111" fill="url(#light)"/><ellipse cx="160" cy="218" rx="106" ry="11" fill="url(#ground)"/><g filter="url(#shadow)" transform="rotate(-10 160 111)">
+ <ellipse cx="159" cy="127" rx="111" ry="70" fill="#96b8d2" opacity=".6"/><path d="M48 108V129C48 170 98 197 159 197S270 170 270 129V108Z" fill="url(#steel)" stroke="#bed4e3" stroke-width="1.2"/>
+ <ellipse cx="159" cy="108" rx="111" ry="69" fill="url(#ice)" stroke="#b1cddb" stroke-width="2"/>
+ <ellipse cx="159" cy="108" rx="96" ry="56" fill="#d2e8ef" stroke="#fff" stroke-width="2"/>
+ <ellipse cx="151" cy="110" rx="40" ry="34" fill="url(#egg)" stroke="#fff4ee" stroke-width="5"/>
+ <ellipse cx="151" cy="110" rx="26" ry="23" fill="#f7d0b9" stroke="#e2a59a" stroke-width="1.5"/><circle cx="146" cy="108" r="11" fill="url(#rose)"/><circle cx="142" cy="103" r="3" fill="#fff" opacity=".8"/>
+ <g fill="#efb7a4" opacity=".8"><circle cx="169" cy="115" r="3"/><circle cx="137" cy="124" r="3.4"/><circle cx="158" cy="94" r="3.5"/><circle cx="129" cy="103" r="2.6"/></g>
+ <g fill="#eef9fd" stroke="#6398b7" stroke-width="1.8" stroke-linecap="round"><ellipse cx="205" cy="88" rx="7" ry="4.5" transform="rotate(-18 205 88)"/><path d="M212 86Q232 68 240 78T255 69" fill="none"/><ellipse cx="211" cy="137" rx="7" ry="4.5" transform="rotate(22 211 137)"/><path d="M218 140q18 16 25 6t15 6" fill="none"/><ellipse cx="101" cy="81" rx="6" ry="4"/><path d="M95 80Q79 63 65 77" fill="none"/></g>
+ <path d="M69 89Q104 51 159 51" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".9"/>
+ </g><g transform="translate(254 45)"><circle r="22" fill="url(#gold)" stroke="#fff" stroke-width="3"/><path d="M-7 0H7M0-7V7" stroke="#fff" stroke-width="3" stroke-linecap="round"/></g></svg>
