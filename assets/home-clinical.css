@@ -1,0 +1,34 @@
+/* Homepage clinical photo carousel — isolated from the existing home designs. */
+.home-clinical{margin:0 0 clamp(26px,4vw,48px);padding:clamp(14px,2.8vw,30px);background:#fff;border:1px solid var(--line);border-radius:22px;box-shadow:0 12px 36px rgba(51,45,57,.06);min-width:0;scroll-margin-top:100px}
+.hc-heading{display:flex;gap:16px;justify-content:space-between;align-items:end;margin-bottom:20px}
+.hc-heading .eyebrow{margin-bottom:9px;color:var(--muted)}
+.hc-heading h3{font-size:clamp(25px,3.1vw,39px)}
+.hc-heading .textlink{flex-shrink:0}
+.hc-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-inline:contain;scrollbar-width:thin;scrollbar-color:#b7a9bd transparent;min-width:0;border-radius:13px}
+.home-clinical.is-enhanced .hc-track{scrollbar-width:none}
+.home-clinical.is-enhanced .hc-track::-webkit-scrollbar{display:none}
+.hc-slide{flex:0 0 100%;min-width:0;scroll-snap-align:start;scroll-snap-stop:always}
+.hc-pair{display:grid;grid-template-columns:minmax(0,64fr) minmax(0,27fr);gap:12px;align-items:start}
+.hc-shot{margin:0;min-width:0}
+.hc-shot a{display:block;position:relative;overflow:hidden;border-radius:13px;aspect-ratio:1672/941;background:#f3edf4;border:1px solid var(--line)}
+.hc-shot.hc-portrait a{aspect-ratio:3/4}
+.hc-shot img{width:100%;height:100%;display:block;object-fit:contain}
+.hc-expand{position:absolute;bottom:10px;right:10px;display:grid;place-items:center;width:33px;height:33px;background:white;color:var(--ink);border:1px solid var(--line);border-radius:50%;font-size:17px}
+.hc-shot a:focus-visible{outline-offset:-4px}
+.hc-slide-caption{display:flex;align-items:center;gap:13px;font-size:14px;font-weight:600;color:var(--ink);padding:12px 2px 7px;margin:0}
+.hc-slide-caption span,.hc-count{font-size:12px;font-variant-numeric:tabular-nums;color:var(--muted);letter-spacing:.06em}
+.hc-controls{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center;padding-top:14px;border-top:1px solid var(--line)}
+.hc-controls[hidden]{display:none}
+.hc-thumbs{display:flex;gap:8px;min-width:0;overflow-x:auto;padding:4px 3px 7px;scrollbar-width:thin}
+.hc-thumb{position:relative;flex:0 0 clamp(64px,8vw,104px);padding:2px;background:white;border:2px solid transparent;border-radius:9px;cursor:pointer}
+.hc-thumb img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:5px}
+.hc-thumb span{position:absolute;bottom:5px;right:5px;color:#fff;background:rgba(40,34,47,.83);font-size:10px;line-height:1.2;padding:3px 5px;border-radius:4px}
+.hc-thumb[aria-pressed="true"]{border-color:#644b79}
+.hc-navigation{display:flex;align-items:center;gap:8px;white-space:nowrap}
+.hc-count{margin-right:6px}
+.hc-arrow{width:42px;height:42px;border:1px solid var(--line);border-radius:50%;background:#f9f5fa;color:var(--ink);font-size:21px;display:grid;place-items:center;padding:0}
+.hc-arrow:hover{background:#eee5ef;border-color:#644b79}
+.hc-note{margin:12px 0 0;font-size:12px}
+@media(max-width:720px){.hc-heading{align-items:start;flex-direction:column;gap:9px}.hc-controls{grid-template-columns:1fr;gap:6px}.hc-navigation{justify-content:flex-end}.hc-pair{gap:8px}.hc-shot a{border-radius:9px}.hc-expand{bottom:6px;right:6px;width:25px;height:25px;font-size:13px}.home-clinical{border-radius:17px}}
+@media(max-width:480px){.hc-pair{grid-template-columns:1fr}.hc-shot.hc-portrait{width:58%;max-width:215px;justify-self:center}.hc-slide-caption{font-size:13px}.hc-heading h3{font-size:27px}.hc-arrow{width:38px;height:38px}}
+@media(prefers-reduced-motion:reduce){.hc-track{scroll-behavior:auto}}
