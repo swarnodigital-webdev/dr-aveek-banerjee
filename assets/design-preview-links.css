@@ -1,0 +1,9 @@
+/* Discreet design switching, available only in the footer. */
+.footer .design-preview-links{display:flex;align-items:center;flex-wrap:wrap;gap:9px 18px;margin-top:25px;padding-top:15px;border-top:1px solid currentColor;font-size:11px;line-height:1.5;color:inherit}
+.footer .design-preview-label{font-weight:650;opacity:.8}
+.footer .design-preview-options{display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px}
+.footer .design-preview-options a{display:inline-block;margin:0;padding:3px 0;color:inherit;font-size:11px;line-height:1.5;opacity:.85;text-decoration:none}
+.footer .design-preview-options a:hover,.footer .design-preview-options a[aria-current="page"]{opacity:1;text-decoration:underline;text-underline-offset:4px}
+.footer .design-preview-options a[aria-current="page"]{font-weight:700}
+.footer .design-preview-links+.fine,.footer .design-preview-links+.footer-bottom{margin-top:13px}
+@media(max-width:480px){.footer .design-preview-links{gap:7px 12px;align-items:flex-start;flex-direction:column}.footer .design-preview-options{gap:6px 15px}}
