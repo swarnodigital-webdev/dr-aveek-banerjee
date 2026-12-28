@@ -52,3 +52,6 @@
 :is(.home3,.home4) .gallery-section .home-clinical{margin-top:0}
 
 .hc-toggle{font-size:18px;font-weight:700;cursor:pointer}.hc-arrow:focus-visible,.hc-thumb:focus-visible{outline:2px solid #0b4679;outline-offset:2px}.home2 .hc-shot a{aspect-ratio:16/9}.home2 .hc-shot.hc-portrait a{aspect-ratio:3/4}.hc-navigation button{cursor:pointer}.hc-toggle[aria-pressed=true]{background:#f4c44b;color:#07345c}@media(max-width:480px){.home2 .hc-pair{grid-template-columns:minmax(0,64fr) minmax(0,27fr)}.home2 .hc-shot.hc-portrait{width:100%;max-width:none}.hc-navigation{flex-wrap:wrap}}
+
+/* Clean image-only slideshow; retain manual and autoplay controls. */
+.home2 .hc-track{margin-bottom:14px}.home2 .hc-shot a{cursor:zoom-in}
