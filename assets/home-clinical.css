@@ -41,3 +41,12 @@
 :is(.home3,.home4) .hc-arrow:hover{background:var(--soft);border-color:var(--accent);color:var(--accent-dark)}
 :is(.home3,.home4) .hc-heading .textlink{color:var(--accent-dark)}
 :is(.home3,.home4) .hc-note{color:var(--muted)}
+
+/* Unified clinical gallery: Home 2 uses its own navy and gold design tokens. */
+.home2 .gallery-section .home-clinical{margin:0;border-radius:12px;box-shadow:none;background:var(--white)}
+.home2 .hc-shot a{background:var(--pale)}
+.home2 .hc-thumb[aria-pressed="true"]{border-color:var(--blue)}
+.home2 .hc-arrow{background:var(--pale);color:var(--blue)}
+.home2 .hc-arrow:hover{border-color:var(--blue);background:var(--pale)}
+.home2 .hc-heading .textlink{color:var(--blue);font-weight:700}
+:is(.home3,.home4) .gallery-section .home-clinical{margin-top:0}
