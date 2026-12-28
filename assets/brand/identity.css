@@ -1,0 +1,14 @@
+/* Three independent, responsive vector identities for Home 1–3. */
+.brand .identity-mark{display:block;flex:0 0 auto;width:48px;height:48px;max-width:none;object-fit:contain}
+.brand .brand-values{display:block;font-family:inherit;font-size:8px;line-height:1.25;letter-spacing:.055em;font-weight:650;margin-top:3px;text-transform:uppercase;white-space:nowrap;color:inherit;opacity:.8}
+.journey-home .brand .identity-mark{width:46px;height:46px}
+.journey-home .brand .brand-values{color:#60436f}
+.home2 .brand .identity-mark{width:55px;height:55px}
+.home2 .brand .brand-values{color:#0b4679}
+.home3 .brand .identity-mark{width:45px;height:45px}
+.home3 .brand .brand-values{color:#a9470a;font-size:7px}
+.footer .brand .identity-mark{width:45px;height:45px}
+.home2 .footer .brand .brand-values,.home3 .footer .brand .brand-values{color:inherit;opacity:.85}
+@media(max-width:980px){.home3 .header .brand .brand-values{font-size:6.5px}}
+@media(max-width:600px){.journey-home .header .brand .identity-mark{width:40px;height:40px}.home2 .site-header .brand .identity-mark{width:43px;height:43px}.home3 .header .brand .identity-mark{width:36px;height:36px}.brand .brand-values{font-size:6.8px}.home3 .header .brand .brand-values{font-size:6px}}
+@media(max-width:370px){.home3 .header .brand .identity-mark{width:32px;height:32px}.home3 .header .brand .brand-values{font-size:5.5px}.journey-home .header .brand .brand-values{font-size:6px}}
