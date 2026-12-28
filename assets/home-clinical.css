@@ -55,3 +55,6 @@
 
 /* Clean image-only slideshow; retain manual and autoplay controls. */
 .home2 .hc-track{margin-bottom:14px}.home2 .hc-shot a{cursor:zoom-in}
+
+/* No visible captions in the homepage photo viewer. */
+.gallery-dialog>p{display:none!important}.home2 figure figcaption,.hc-slide-caption,.hc-expand{display:none!important}
