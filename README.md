@@ -1,9 +1,7 @@
-# Dr. Aveek Banerjee — website review build
+# Dr. Aveek Banerjee — approved website review build
 
-20-page static website. Open `index.html` locally, or enable GitHub Pages under Settings → Pages → Deploy from a branch → `main` / `(root)`. No build command required.
+Home 2 (navy blue, gold, white-coat identity) is the master design. The canonical homepage is `index.html`; `home2.html` redirects to it, preserving query and fragment in JavaScript-enabled browsers.
 
-This version uses the supplied Facebook cover as the brand reference: green, cyan, blue and yellow. The original cover is included on the media page.
+The pre-selection snapshot is saved on `archive/pre-client-selection`. Other concepts are unlinked, noindex previews at `preview-home1.html`, `home3.html`, and `home4.html` until a decision on retiring them. They are not private on public GitHub Pages.
 
-**Review only:** Pages currently have noindex and robots disallow. This does not make a public GitHub Pages site private. Confirm doctor approval before public deployment; see README.txt for content, appointment, privacy and launch checks.
-
-<!-- GitHub Pages configured: main / (root). Review deployment requested. -->
+Use the approved header, footer, white-coat logo and shared tokens in `assets/approved-theme.css` and mobile menu in `assets/approved-navigation.js` for inner pages. Preserve page-specific content and scripts. For larger changes, work on a development branch and check links, responsive layout, accessibility and appointment flows before merging to main. Static HTML/CSS/JS, no required build command. GitHub Pages serves main/root. Keep noindex and robots disallow until clinical content, credentials, chamber details, photo publication, privacy, and launch are approved. The site does not confirm bookings and has no booking backend. See README.txt for launch checks.
